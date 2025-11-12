@@ -1,0 +1,119 @@
+Multi-Role Pattern 檔案樹狀圖
+═══════════════════════════════════════════════════════════════
+
+.kiro/
+│
+├── agents/                                    主資料夾
+│   │
+│   ├── 📋 核心檔案
+│   │   ├── handoff.md                        ⭐ 任務交接文件（核心）
+│   │   └── artifacts/                        📦 產出物資料夾
+│   │       └── README.md                     說明文件
+│   │
+│   ├── 👥 角色定義檔案（8 個）
+│   │   ├── 01-issue-analyst.md              角色 1：問題分析師
+│   │   ├── 02-code-archaeologist.md         角色 2：程式碼考古學家
+│   │   ├── 03-solution-architect.md         角色 3：解決方案架構師
+│   │   ├── 04-build-engineer.md             角色 4：建構工程師
+│   │   ├── 05-implementation-specialist.md  角色 5：實作專家
+│   │   ├── 06-test-engineer.md              角色 6：測試工程師
+│   │   ├── 07-qa-specialist.md              角色 7：品質保證專家
+│   │   └── 08-documentation-specialist.md   角色 8：文件專家
+│   │
+│   ├── 🚀 入口文件
+│   │   ├── START-HERE.md                    ⭐ 最佳起點
+│   │   ├── INDEX.md                         📚 文件索引
+│   │   └── QUICKSTART.md                    ⚡ 快速開始
+│   │
+│   ├── 📚 核心文件
+│   │   ├── README.md                        📖 系統完整說明
+│   │   └── USAGE.md                         📘 詳細使用指南
+│   │
+│   ├── 📖 參考文件
+│   │   ├── EXAMPLE.md                       💡 完整範例
+│   │   ├── WORKFLOW.md                      🔄 流程圖
+│   │   ├── STRUCTURE.md                     🏗️  檔案結構
+│   │   ├── CHECKLIST.md                     ✅ 檢查清單
+│   │   ├── TEST-TASK.md                     🧪 測試任務
+│   │   ├── INSTALLATION-COMPLETE.md         ✅ 安裝確認
+│   │   ├── SUMMARY.md                       📊 系統總結
+│   │   └── FILE-TREE.txt                    🌳 本檔案
+│   │
+│   └── ⚙️ 設定檔案
+│       └── .gitignore                       Git 忽略設定
+│
+└── hooks/                                    Hook 資料夾
+    └── multi-role-handoff.json              🔗 自動觸發設定
+
+═══════════════════════════════════════════════════════════════
+
+📊 統計資訊
+───────────────────────────────────────────────────────────────
+總檔案數：        25 個
+Markdown 文件：   22 個
+JSON 設定檔：     1 個
+文字檔案：        1 個
+其他檔案：        1 個（.gitignore）
+總大小：          約 100 KB
+
+═══════════════════════════════════════════════════════════════
+
+🎯 快速導航
+───────────────────────────────────────────────────────────────
+新手入門：        START-HERE.md → QUICKSTART.md → TEST-TASK.md
+完整文件：        INDEX.md
+系統說明：        README.md
+使用指南：        USAGE.md
+範例參考：        EXAMPLE.md
+流程圖：          WORKFLOW.md
+檢查清單：        CHECKLIST.md
+
+═══════════════════════════════════════════════════════════════
+
+📝 檔案大小分布
+───────────────────────────────────────────────────────────────
+WORKFLOW.md                 ████████████████ 16 KB（最大）
+STRUCTURE.md                ███████ 7.2 KB
+INDEX.md                    ██████ 5.8 KB
+CHECKLIST.md                █████ 5.2 KB
+SUMMARY.md                  █████ 5.1 KB
+EXAMPLE.md                  █████ 5.0 KB
+TEST-TASK.md                ████ 4.5 KB
+INSTALLATION-COMPLETE.md    ████ 4.4 KB
+QUICKSTART.md               ████ 3.9 KB
+README.md                   ███ 3.5 KB
+USAGE.md                    ███ 3.5 KB
+08-documentation-specialist ███ 3.1 KB
+07-qa-specialist           ███ 2.9 KB
+05-implementation-specialist ███ 2.9 KB
+06-test-engineer           ███ 2.7 KB
+04-build-engineer          ███ 2.6 KB
+03-solution-architect      ██ 2.5 KB
+02-code-archaeologist      ██ 2.2 KB
+handoff.md                 ██ 2.0 KB
+01-issue-analyst           ██ 1.8 KB
+START-HERE.md              █ 0.9 KB（最小）
+
+═══════════════════════════════════════════════════════════════
+
+✨ 系統特色
+───────────────────────────────────────────────────────────────
+✅ 8 個專屬角色，自動協作
+✅ 完整的文件系統（22 個文件）
+✅ 自動化工作流程
+✅ 結構化的產出物格式
+✅ Agent Hook 自動觸發
+✅ 完整的範例和教學
+✅ 詳細的檢查清單
+✅ 視覺化的流程圖
+
+═══════════════════════════════════════════════════════════════
+
+🚀 開始使用
+───────────────────────────────────────────────────────────────
+1. 開啟 START-HERE.md
+2. 閱讀 QUICKSTART.md
+3. 執行 TEST-TASK.md
+4. 編輯 handoff.md 開始你的第一個任務
+
+═══════════════════════════════════════════════════════════════

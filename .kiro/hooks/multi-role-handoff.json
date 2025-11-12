@@ -1,0 +1,22 @@
+{
+  "name": "Multi-Role Pattern Handoff",
+  "description": "當 handoff.md 儲存時，自動觸發下一個角色接棒",
+  "version": "1.0.0",
+  "trigger": {
+    "type": "file-save",
+    "pattern": ".kiro/agents/handoff.md"
+  },
+  "enabled": true,
+  "action": {
+    "type": "agent-execution",
+    "instructions": "讀取 .kiro/agents/handoff.md 檔案，檢查當前角色和狀態。如果當前角色已標記為完成（completed），則啟動下一個角色。讀取 artifacts 資料夾中所有先前角色的報告，繼承所有工作成果，並執行當前角色的任務。"
+  },
+  "context": {
+    "includeFiles": [
+      ".kiro/agents/handoff.md",
+      ".kiro/agents/artifacts/*.md",
+      ".kiro/agents/README.md"
+    ],
+    "includeCurrentRole": true
+  }
+}
